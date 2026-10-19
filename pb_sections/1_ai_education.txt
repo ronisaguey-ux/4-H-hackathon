@@ -1,0 +1,21 @@
+AI EDUCATION — how AI was used on this project
+CornShield AI is a working example of using AI to solve an agriculture problem:
+
+WHAT THE AI DOES
+- It looks at a photograph of a corn leaf and identifies the foliar disease, using a multimodal
+  vision model (or a fully offline local computer-vision engine when there is no connection).
+- It then measures severity: a colour-space lesion segmentation separates necrotic lesions from
+  healthy chlorophyll and reports the percentage of leaf area affected, mapped to Extension
+  economic thresholds (Early <5%, Moderate 5-20%, Severe >20%).
+
+WHAT I DID MYSELF
+- I framed the problem from real Extension literature (Crop Protection Network, Iowa State, Purdue).
+- I hand-assembled the treatment database from Land-Grant University bulletins so the AI can never
+  invent a pesticide dosage.
+- I set the confidence floor (70%) and built the "unsure" path so the model refuses to guess.
+- I built and tested the web app.
+
+WHAT I LEARNED
+- AI is most useful when it is fenced in: the vision model names the disease, but every number and
+  every treatment comes from a source I control.
+- The hardest part was not the model - it was calibration and honesty about what the tool cannot do.
