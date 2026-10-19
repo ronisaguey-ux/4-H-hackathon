@@ -1,0 +1,12 @@
+BACKGROUND INFORMATION
+- Tar Spot (Phyllachora maydis) was first confirmed in the US in 2015 (northern Indiana/Illinois)
+  and spread across the Upper Midwest by 2018-2021.
+- Sources: Crop Protection Network (CPN-2012), Iowa State University Extension IPM 0044,
+  Purdue Extension BP-89-W, USDA ERS.
+- Documented impact: 50-60 bu/acre yield loss in severe epidemic seasons.
+- The management window is VT (tasseling) to R3 (milk stage). Spraying before VT can be wasted;
+  spraying after R3 is too late (and the 30-day pre-harvest interval blocks it).
+- Why diagnosis is hard: early Tar Spot stromata mimic insect frass, mature rust pustules, and
+  harmless saprophytic fungi under naked-eye inspection.
+- Existing options: guess-and-spray ($32-42/acre), or mail a sample to a diagnostic clinic
+  ($25-40, 5-10 business days).
