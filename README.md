@@ -1,4 +1,4 @@
-# CornShield AI 🌽🛡️
+# CornShield AI
 ### Midwest Corn Foliar Disease Early-Detection, Severity & Extension Treatment Engine
 
 [![Competition](https://img.shields.io/badge/4--H-AI%20in%20Ag%20Challenge%202026-green.svg)](https://events.projectboard.world/4HAIinAg)
@@ -11,7 +11,7 @@
 
 ---
 
-## 📌 The Problem: The Tar Spot Crisis in Iowa & The Corn Belt
+## Problem Context: Tar Spot in Iowa and the Corn Belt
 
 American farmers plant over 90 million acres of corn annually, including over 13 million acres across Iowa. Since 2018, **Tar Spot** (*Phyllachora maydis*) and foliar blights like **Gray Leaf Spot** (*Cercospora zeae-maydis*) have emerged as an aggressive threat:
 * **Catastrophic Yield Losses:** In severe epidemic seasons, Tar Spot defoliates the upper canopy (the critical "ear leaf" responsible for over 70% of grain fill), slashing yields by **50 to 60 bushels per acre** and causing over **$1.5 billion in annual regional losses** (Crop Protection Network CPN-2012 / Iowa State University Extension IPM 0044).
@@ -21,7 +21,7 @@ American farmers plant over 90 million acres of corn annually, including over 13
 
 ---
 
-## 🚀 The Solution: What CornShield AI Does
+## System Capabilities
 
 A farmer photographs a corn leaf from a smartphone in the field. Within 1.2 seconds, the application delivers:
 
@@ -37,7 +37,7 @@ A farmer photographs a corn leaf from a smartphone in the field. Within 1.2 seco
 
 ---
 
-## ⚡ 1-Command Quickstart
+## Quickstart
 
 Run the entire application in a single terminal command:
 
@@ -66,7 +66,7 @@ export GEMINI_API_KEY="your-gemini-key"
 
 ---
 
-## 🧪 1-Click Judge Evaluation Gallery
+## Evaluation Gallery
 
 For instant evaluation without needing to upload field photos, the user interface features **pre-loaded botanical benchmark specimens**:
 
@@ -89,7 +89,7 @@ Click the **"Ambiguous / Non-Leaf"** button in the web app:
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 .
@@ -128,7 +128,7 @@ Click the **"Ambiguous / Non-Leaf"** button in the web app:
 
 ---
 
-## 🔬 Automated Test Suite
+## Automated Test Suite
 
 CornShield AI includes an automated test suite verifying 100% of core components:
 
@@ -149,7 +149,7 @@ python3 -m unittest discover -s tests
 
 ---
 
-## 🔒 Security & Privacy
+## Security and Privacy
 
 * **Zero Secrets in Git History:** `.gitignore` strictly blocks `.env`, `*.env`, database files, and temporary caches. No API keys or tokens are stored in the git tree.
 * **Local Data Sovereignty:** Scouting logs and field records remain stored locally on device in SQLite (`data/scans.db`).
@@ -157,7 +157,7 @@ python3 -m unittest discover -s tests
 
 ---
 
-## 📚 Deliverables & Documentation Links
+## Deliverables and Documentation Links
 
 1. **[PROJECT_REPORT.md](PROJECT_REPORT.md):** Comprehensive 8-section submission report matching the National 4-H evaluation rubric, including the mandatory step-by-step AI Usage Statement, problem identification, agronomic economics, and limitations.
 2. **[VIDEO_SCRIPT.md](VIDEO_SCRIPT.md):** 3-to-5 minute video presentation script and scene-by-scene storyboard for Level 2 judges.
@@ -165,7 +165,7 @@ python3 -m unittest discover -s tests
 
 ---
 
-## 🏛️ Land-Grant University Extension Citations
+## Land-Grant University Extension Citations
 
 * **Crop Protection Network (CPN-2012):** *Tar Spot of Corn*, Purdue Extension, Iowa State University Extension, Univ. of Wisconsin Extension. [Link](https://cropprotectionnetwork.org/publications/tar-spot-of-corn)
 * **Iowa State University Extension and Outreach (IPM 0044 / CPN-2015):** *Fungicide Efficacy for Control of Corn Diseases*. [Link](https://crops.extension.iastate.edu/cropnews)
