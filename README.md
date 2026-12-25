@@ -1,6 +1,9 @@
 # CornShield AI
 ### Midwest Corn Foliar Disease Early-Detection, Severity & Extension Treatment Engine
 
+
+***NOTE THIS REPO IS NO LONGER MAINTAINED BY ME***
+
 [![Competition](https://img.shields.io/badge/4--H-AI%20in%20Ag%20Challenge%202026-green.svg)](https://events.projectboard.world/4HAIinAg)
 [![Division](https://img.shields.io/badge/Division-Level%202%20(16--18)-blue.svg)](https://events.projectboard.world/4HAIinAg)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
